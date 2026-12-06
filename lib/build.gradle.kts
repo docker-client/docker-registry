@@ -35,9 +35,21 @@ dependencies {
         }
       }
     }
+    // The upper bound excludes the old date-style releases (e.g. 2026-03-13T20-13-00),
+    // which Gradle and Maven would otherwise rank above the 2.0.x releases.
     implementation("de.gesellix:docker-filesocket") {
       version {
-        strictly("[2.0.0-202606131111,)")
+        strictly("[2.0.0-202606131111,3)")
+      }
+    }
+    implementation("de.gesellix:docker-remote-api-client") {
+      version {
+        strictly("[2.0.0-202606131218,3)")
+      }
+    }
+    implementation("de.gesellix:docker-remote-api-model-1-52") {
+      version {
+        strictly("[2.0.0-202606131148,3)")
       }
     }
     listOf(
@@ -52,8 +64,8 @@ dependencies {
       }
     }
   }
-  implementation("de.gesellix:docker-remote-api-client:[2.0.0-202606131218,)")
-  implementation("de.gesellix:docker-remote-api-model-1-44:[2.0.0-202606131148,)")
+  implementation("de.gesellix:docker-remote-api-client:2.0.202612061653")
+  implementation("de.gesellix:docker-remote-api-model-1-52:2.0.202612062145")
 
   implementation("org.slf4j:slf4j-api:${libs.versions.slf4jVersionrange.get()}!!${libs.versions.slf4j.get()}")
   testImplementation("ch.qos.logback:logback-classic:${libs.versions.logbackVersionrange.get()}!!${libs.versions.logback.get()}")
