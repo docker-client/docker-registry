@@ -3,6 +3,21 @@
 
 # docker-registry
 
+> [!IMPORTANT]
+> **Moved.** `DockerRegistry` and `LocalDocker` are now test fixtures of
+> [docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client),
+> starting with version `2.0.202612062312`, in the same package (`de.gesellix.docker.registry`).
+> This repository receives no further updates; released versions stay available on Maven Central.
+>
+> With Gradle, replace `de.gesellix:docker-registry` with:
+>
+> ```kotlin
+> testImplementation(testFixtures("de.gesellix:docker-remote-api-client:<version>"))
+> ```
+>
+> Why: docker-registry depended on a released docker-remote-api-client, whose tests depended
+> on docker-registry. The test fixtures always match the client version.
+
 ## Container image
 
 `DockerRegistry` runs a throwaway registry for tests using
