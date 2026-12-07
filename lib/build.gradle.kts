@@ -64,7 +64,7 @@ dependencies {
       }
     }
   }
-  implementation("de.gesellix:docker-remote-api-client:2.0.202612061653")
+  implementation("de.gesellix:docker-remote-api-client:2.0.202612062312")
   implementation("de.gesellix:docker-remote-api-model-1-52:2.0.202612062145")
 
   implementation("org.slf4j:slf4j-api:${libs.versions.slf4jVersionrange.get()}!!${libs.versions.slf4j.get()}")
